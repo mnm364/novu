@@ -2123,6 +2123,15 @@ export const MCP_SERVERS: McpServer[] = [
     oauth: { mode: McpConnectionAuthModeEnum.ProviderManaged },
   },
   {
+    id: 'roam-virtual-office',
+    name: 'Roam Virtual Office',
+    description: 'Chat, meetings, transcripts, recordings, and calendar from your virtual office.',
+    url: 'https://api.ro.am/mcp',
+    category: 'communication',
+    popular: false,
+    oauth: { mode: McpConnectionAuthModeEnum.Dcr },
+  },
+  {
     id: 's-p-global',
     name: 'S&P Global',
     description: 'Connect S&P Global to your agent via the managed runtime provider.',
